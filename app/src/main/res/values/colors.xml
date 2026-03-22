@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brand_bg">#0F0518</color>
+    <color name="brand_sidebar">#150723</color>
+    <color name="brand_pink">#E000FF</color>
+    <color name="brand_purple">#7A00FF</color>
+    <color name="card_bg">#66000000</color>
+</resources>
